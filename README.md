@@ -1,4 +1,4 @@
-# Long Video Clip Miner
+# Long Video Clip Miner by Hanzla
 
 Find independent short clips in a podcast, vlog or interview using transcript windows.
 
